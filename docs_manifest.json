@@ -9,8 +9,8 @@
       "last_updated": "2026-11-18T11:23:36.876493+00:00"
     },
     "developer-guide/adding-platform-adapters.md": {
-      "sha": "04159913e24f0d6ab66c4048b94d06d8594e5dd3",
-      "last_updated": "2026-11-28T17:26:20.137657+00:00"
+      "sha": "793341c00f43de337db34d583823e0f9ecdd530e",
+      "last_updated": "2026-11-28T23:29:53.159560+00:00"
     },
     "developer-guide/adding-providers.md": {
       "sha": "542f8ff34de36680dacbc127b649603b3320621a",
@@ -73,8 +73,8 @@
       "last_updated": "2026-09-25T04:22:59.917100+00:00"
     },
     "developer-guide/gateway-internals.md": {
-      "sha": "a4f9c483ac5a25ed79f1afe76b76353d66548133",
-      "last_updated": "2026-11-28T17:26:20.874022+00:00"
+      "sha": "bc2654efe63c5261950cd6899668d59c27e642d3",
+      "last_updated": "2026-11-28T23:29:53.744800+00:00"
     },
     "developer-guide/image-gen-provider-plugin.md": {
       "sha": "411f9f9f7f7545b18b8d6479061f7c717ddc5090",
@@ -85,8 +85,8 @@
       "last_updated": "2026-11-27T21:00:14.409224+00:00"
     },
     "developer-guide/model-provider-plugin.md": {
-      "sha": "e52e824e0fd37a4f0daa4bc5128ffd99b8b2dd96",
-      "last_updated": "2026-11-26T03:26:30.308277+00:00"
+      "sha": "f24419f2678fbcc117f62232f4d77980145addf4",
+      "last_updated": "2026-11-28T23:29:54.029453+00:00"
     },
     "developer-guide/plugin-llm-access.md": {
       "sha": "a619c06ae25e17c6d0b0f1cb93fd9e3ea8e6c4db",
@@ -153,16 +153,16 @@
       "last_updated": "2026-09-18T23:08:36.921771+00:00"
     },
     "getting-started/nix-setup.md": {
-      "sha": "a7f68011e607488d48f152cd4ecf329d52e9bd07",
-      "last_updated": "2026-11-28T17:26:21.672393+00:00"
+      "sha": "291662b2bd8e72b2abc74e1daeae7607ce7ddc2c",
+      "last_updated": "2026-11-28T23:29:54.618999+00:00"
     },
     "getting-started/platform-support.md": {
       "sha": "caaf456500b2bbe67972ec99454cf8ce7219b2ec",
       "last_updated": "2026-11-26T03:26:31.736904+00:00"
     },
     "getting-started/quickstart.md": {
-      "sha": "18d454ef20cdbe9f1a24faa68ca2d74f8c54ed27",
-      "last_updated": "2026-11-19T20:19:24.708868+00:00"
+      "sha": "e4722804275165893f7dc464fbfb316f249849d9",
+      "last_updated": "2026-11-28T23:29:54.835481+00:00"
     },
     "getting-started/termux.md": {
       "sha": "69d3f0b6c32fafc48c48566553d5886c24fcff9c",
@@ -237,8 +237,8 @@
       "last_updated": "2026-09-19T20:22:03.246542+00:00"
     },
     "guides/microsoft-graph-app-registration.md": {
-      "sha": "0edcd914902ce5611707e6c5fbcd2f8a562e95e3",
-      "last_updated": "2026-11-17T07:26:11.726339+00:00"
+      "sha": "b11b6d8cb7ff1c7e0b19e62e93824668217d3c33",
+      "last_updated": "2026-11-28T23:29:55.138379+00:00"
     },
     "guides/migrate-from-openclaw.md": {
       "sha": "3dd52799ff3159d91c861703b05ea9c73a26cf56",
@@ -253,8 +253,8 @@
       "last_updated": "2026-10-09T10:17:26.231526+00:00"
     },
     "guides/operate-teams-meeting-pipeline.md": {
-      "sha": "674a3c1c77bf6d0db0133c17da44d651eae0063e",
-      "last_updated": "2026-09-18T23:08:44.237465+00:00"
+      "sha": "ca6f626178674b5ba97b7203c0f3909640ff0fa3",
+      "last_updated": "2026-11-28T23:29:55.440289+00:00"
     },
     "guides/pipe-script-output.md": {
       "sha": "008a7d27ba6a14ae21541bd3311992ab0b2b03cd",
@@ -329,8 +329,8 @@
       "last_updated": "2026-11-13T05:59:01.487259+00:00"
     },
     "integrations/providers.md": {
-      "sha": "c3c88b9f6ca02369fdd1c320537b07e83899719a",
-      "last_updated": "2026-11-18T11:23:42.729689+00:00"
+      "sha": "c361260126c0478be2d1619f993132d8a58af549",
+      "last_updated": "2026-11-28T23:29:55.726540+00:00"
     },
     "reference/_category_.json": {
       "sha": "8150d97ad57c8f434b72e9cc65a58abd091787c6",
@@ -345,8 +345,8 @@
       "last_updated": "2026-11-28T17:26:22.482061+00:00"
     },
     "reference/environment-variables.md": {
-      "sha": "18f3a081bd5633749f3c0dd8af787866ec5cb918",
-      "last_updated": "2026-11-28T17:26:22.960174+00:00"
+      "sha": "80b99640c271838fc4822af8327bacc65e66e29f",
+      "last_updated": "2026-11-28T23:29:56.026810+00:00"
     },
     "reference/faq.md": {
       "sha": "9534a4306bfc92bdebaf3ff883464743dd0e1836",
@@ -373,16 +373,16 @@
       "last_updated": "2026-10-29T09:41:35.364451+00:00"
     },
     "reference/slash-commands.md": {
-      "sha": "6637b5caf2553d32603a0dad3ad4ffc6f2b2d49a",
-      "last_updated": "2026-11-16T00:53:11.090662+00:00"
+      "sha": "8468326c69a09496d72276e918235063910b8db8",
+      "last_updated": "2026-11-28T23:29:56.313717+00:00"
     },
     "reference/tools-reference.md": {
       "sha": "541281e816e7ebbba56e0ea94aac1284e6325d7b",
       "last_updated": "2026-11-26T16:40:52.940526+00:00"
     },
     "reference/toolsets-reference.md": {
-      "sha": "ee4cefc4cd498ce783bd994e4d2a20611cdab359",
-      "last_updated": "2026-11-28T17:26:23.304153+00:00"
+      "sha": "22026206d5d99bc00da53d1a8aeed1410ee38fc1",
+      "last_updated": "2026-11-28T23:29:56.602417+00:00"
     },
     "user-guide/_category_.json": {
       "sha": "7911fa56fec15dafb51ceb520070a85fadf7addc",
@@ -397,8 +397,8 @@
       "last_updated": "2026-11-12T06:43:07.736937+00:00"
     },
     "user-guide/configuration.md": {
-      "sha": "0b3234d78474cfe83616bd163aece3f89867e51a",
-      "last_updated": "2026-11-28T17:26:23.640770+00:00"
+      "sha": "4b2712856bb4e7020b0ae0c09ceee0a634c2f5d0",
+      "last_updated": "2026-11-28T23:29:56.885281+00:00"
     },
     "user-guide/configuring-models.md": {
       "sha": "3e15fe3b8a97ddeaa7bfd996c3fd5f90849770d9",
@@ -441,8 +441,8 @@
       "last_updated": "2026-11-13T21:19:35.445411+00:00"
     },
     "user-guide/features/built-in-plugins.md": {
-      "sha": "eaecd518f9165671271a514ceea757bebfd3e27e",
-      "last_updated": "2026-11-18T11:23:43.929842+00:00"
+      "sha": "e8736ad9104dc283a74976512c67b67c60affcc9",
+      "last_updated": "2026-11-28T23:29:57.165514+00:00"
     },
     "user-guide/features/code-execution.md": {
       "sha": "b41a72099a336d1df0df23e09eb9021d13830df9",
@@ -493,8 +493,8 @@
       "last_updated": "2026-11-24T02:03:54.431369+00:00"
     },
     "user-guide/features/fallback-providers.md": {
-      "sha": "f1678b20db2d6b45d39e3888e28ad434a3c2bf03",
-      "last_updated": "2026-11-17T18:20:22.864604+00:00"
+      "sha": "27c19fc6a50d515036c3725a24d61574d0269840",
+      "last_updated": "2026-11-28T23:29:57.452652+00:00"
     },
     "user-guide/features/goals.md": {
       "sha": "6f5626ae68f9512b8edf6838b704f1e562c33447",
@@ -525,8 +525,8 @@
       "last_updated": "2026-10-20T14:12:46.961724+00:00"
     },
     "user-guide/features/kanban.md": {
-      "sha": "879b3fde1db6980431dfb8524561547c913d1318",
-      "last_updated": "2026-11-26T03:26:34.562321+00:00"
+      "sha": "1211eac58ab23d5a6cc664f3f164e9ed87d27949",
+      "last_updated": "2026-11-28T23:29:57.768719+00:00"
     },
     "user-guide/features/lsp.md": {
       "sha": "d580741915982a10bd08f2585ec681a6512df8fa",
@@ -613,8 +613,8 @@
       "last_updated": "2026-09-25T04:23:19.154246+00:00"
     },
     "user-guide/features/web-dashboard.md": {
-      "sha": "9fea8dad6b3a7065190981c946d309bf9e9a753a",
-      "last_updated": "2026-11-28T17:26:24.969416+00:00"
+      "sha": "e12ef194831966134a47515e0a059f2c91b260ee",
+      "last_updated": "2026-11-28T23:29:58.036738+00:00"
     },
     "user-guide/features/web-search.md": {
       "sha": "1288ee9e391d6030261ecdaa456021ed935d01af",
@@ -641,8 +641,8 @@
       "last_updated": "2026-08-09T09:10:42.461411+00:00"
     },
     "user-guide/messaging/a2a.md": {
-      "sha": "2dd70b3c02a45f55c6f60c51c9f9253f3d0920e8",
-      "last_updated": "2026-11-13T21:19:37.181650+00:00"
+      "sha": "351a044751a8898fe51c89c998f5c13f364471f9",
+      "last_updated": "2026-11-28T23:29:58.312471+00:00"
     },
     "user-guide/messaging/bluebubbles.md": {
       "sha": "f195ed9bf771ed13202cd440bf8574aabb5f07a4",
@@ -677,8 +677,8 @@
       "last_updated": "2026-10-11T05:08:54.673849+00:00"
     },
     "user-guide/messaging/index.md": {
-      "sha": "24612f10de387ca0d5f645a1313f4d5058b187af",
-      "last_updated": "2026-11-28T17:26:25.814982+00:00"
+      "sha": "16c1fe009b2ba682fd0395a2fb660e4bbbdfe9d1",
+      "last_updated": "2026-11-28T23:29:58.550503+00:00"
     },
     "user-guide/messaging/irc.md": {
       "sha": "4fd21061621fc5e44a64222b7813561b41b28dd9",
@@ -697,8 +697,8 @@
       "last_updated": "2026-11-13T21:19:38.084372+00:00"
     },
     "user-guide/messaging/msgraph-webhook.md": {
-      "sha": "25b359690d525db1f211b573ad56e18e944597fb",
-      "last_updated": "2026-09-18T23:09:13.191622+00:00"
+      "sha": "46f98d04474c0f9a6d4b888cc25934f2aee7a869",
+      "last_updated": "2026-11-28T23:29:58.831354+00:00"
     },
     "user-guide/messaging/ntfy.md": {
       "sha": "8dd632006463224a10a3fcc3cbafcb6969ab4121",
@@ -741,12 +741,12 @@
       "last_updated": "2026-09-25T04:23:22.792760+00:00"
     },
     "user-guide/messaging/teams-meetings.md": {
-      "sha": "52e022333579478777e2717a9728e0b2bcdb57a9",
-      "last_updated": "2026-09-18T23:09:15.657330+00:00"
+      "sha": "19cc8ef61fc9dbc7fe4de664b1a825620a779b82",
+      "last_updated": "2026-11-28T23:29:59.111042+00:00"
     },
     "user-guide/messaging/teams.md": {
-      "sha": "f92366fc7a5b43c7c609a34c420d6f1a3c057dde",
-      "last_updated": "2026-09-25T04:23:23.100902+00:00"
+      "sha": "5ac813581a4cf9e25c4e603b9ecd5f29ef7d261c",
+      "last_updated": "2026-11-28T23:29:59.397990+00:00"
     },
     "user-guide/messaging/telegram.md": {
       "sha": "04fb5f05cf46eb980835c7263cca9e31e4b5cd2e",
@@ -765,8 +765,8 @@
       "last_updated": "2026-11-28T17:26:26.538094+00:00"
     },
     "user-guide/messaging/weixin.md": {
-      "sha": "8216be13c790e0def59142de7bd4a2b5c46be81b",
-      "last_updated": "2026-09-25T04:23:23.697232+00:00"
+      "sha": "f2389fab2fbb76152019b89a765eb1305082f2e9",
+      "last_updated": "2026-11-28T23:29:59.718732+00:00"
     },
     "user-guide/messaging/whatsapp-cloud.md": {
       "sha": "51aa19f9188fcda02a6d2e97e100e052e5098f3b",
@@ -809,8 +809,8 @@
       "last_updated": "2026-11-13T21:19:39.892032+00:00"
     },
     "user-guide/security.md": {
-      "sha": "a2f53ee93583a96aff303f31f0c8dce6d9407c82",
-      "last_updated": "2026-11-20T19:50:44.033997+00:00"
+      "sha": "307ef257d7998136543bd7bcd9a761bd0fdc62c2",
+      "last_updated": "2026-11-28T23:29:59.936138+00:00"
     },
     "user-guide/sessions.md": {
       "sha": "b6e43fbafe3be1ef6de85a6d6fa7b6f588d9fe0b",
@@ -925,8 +925,8 @@
       "last_updated": "2026-10-23T11:20:38.819200+00:00"
     },
     "user-guide/skills/bundled/productivity/productivity-teams-meeting-pipeline.md": {
-      "sha": "60eb2d6a3cdc14e8fdaa567f3e285969c47a49f1",
-      "last_updated": "2026-09-20T20:36:15.089919+00:00"
+      "sha": "f42f84fef7dd3b75259a77e0286dcffb89a6d1d8",
+      "last_updated": "2026-11-28T23:30:00.223721+00:00"
     },
     "user-guide/skills/bundled/productivity/productivity-weekly-review-planning.md": {
       "sha": "e930ed4e3bddc5acf0d60760fcec36a3fed3fada",
@@ -1525,8 +1525,8 @@
       "last_updated": "2026-09-20T20:36:25.158095+00:00"
     },
     "user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-dynamic-workflow.md": {
-      "sha": "221feca5b944e8417a4335ac55b0f475e65e6862",
-      "last_updated": "2026-09-19T20:22:24.263099+00:00"
+      "sha": "9ce5efb37d61fce452acc796d5ac4c027acb6e48",
+      "last_updated": "2026-11-28T23:30:00.514165+00:00"
     },
     "user-guide/skills/optional/creative/creative-mono-color.md": {
       "sha": "a0582ae44b66fbf99ae3d3a9f51d0686c832636d",
@@ -1689,8 +1689,8 @@
       "last_updated": "2026-11-18T11:23:38.803850+00:00"
     },
     "developer-guide/gateway-command-parity.md": {
-      "sha": "3c8a7442135f6b24ff4db20a92d96141725033a9",
-      "last_updated": "2026-11-14T05:48:30.310087+00:00"
+      "sha": "8227e8b2c854e7e1a568c304cb9d8f44e3b1dc46",
+      "last_updated": "2026-11-28T23:29:53.440938+00:00"
     },
     "developer-guide/gateway-local-sessions.md": {
       "sha": "ac304783983f06baf3c148e1a77f032090f81be6",
@@ -1741,8 +1741,8 @@
       "last_updated": "2026-11-14T19:50:00.107889+00:00"
     },
     "user-guide/skills/optional/research/research-llm-wiki.md": {
-      "sha": "8f79702f7ae4bc2776da6d39b67dd4d3269b753c",
-      "last_updated": "2026-10-29T09:42:14.460776+00:00"
+      "sha": "d3995d76eb9b87d613b0cf834f7b0cb316e2dec0",
+      "last_updated": "2026-11-28T23:30:00.794623+00:00"
     },
     "user-guide/skills/optional/software-development/software-development-hermes-agent-skill-authoring.md": {
       "sha": "1bd4ecea0ede5460d253801bfcb1a51de3943ef3",
@@ -1765,8 +1765,8 @@
       "last_updated": "2026-11-05T17:14:14.194942+00:00"
     },
     "developer-guide/plugins/public-api.md": {
-      "sha": "6ff31a4457a42822a656731f7e7df02462769f01",
-      "last_updated": "2026-11-26T03:26:30.704355+00:00"
+      "sha": "9bc8d2642fcfe81d3dc12cdf8dc873bfc82ebde0",
+      "last_updated": "2026-11-28T23:29:54.329869+00:00"
     },
     "developer-guide/gateway-ssh-clients.md": {
       "sha": "a0525e5d143964cc9da7a2f0ab9762b126c185e0",
@@ -1781,7 +1781,7 @@
       "last_updated": "2026-11-18T11:23:42.427009+00:00"
     }
   },
-  "last_updated": "2026-11-28T17:26:27.091376+00:00",
+  "last_updated": "2026-11-28T23:30:01.001467+00:00",
   "source": {
     "owner": "NousResearch",
     "repo": "hermes-agent",
