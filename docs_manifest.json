@@ -5,36 +5,36 @@
       "last_updated": "2026-08-09T09:09:58.475640+00:00"
     },
     "developer-guide/acp-internals.md": {
-      "sha": "4e2d50f22db907a1c66104714687213643dd3144",
-      "last_updated": "2026-11-18T11:23:36.876493+00:00"
+      "sha": "e665b9f45eb301bfb677cc979da33e1860a65a24",
+      "last_updated": "2026-12-02T14:58:44.287625+00:00"
     },
     "developer-guide/adding-platform-adapters.md": {
-      "sha": "793341c00f43de337db34d583823e0f9ecdd530e",
-      "last_updated": "2026-11-28T23:29:53.159560+00:00"
+      "sha": "c198301523059258f87940a68f752de36f1db4d1",
+      "last_updated": "2026-12-02T14:58:44.579800+00:00"
     },
     "developer-guide/adding-providers.md": {
-      "sha": "542f8ff34de36680dacbc127b649603b3320621a",
-      "last_updated": "2026-11-04T21:10:22.788074+00:00"
+      "sha": "2d39beee21f74baee0d363245151693d6aad49f4",
+      "last_updated": "2026-12-02T14:58:44.897372+00:00"
     },
     "developer-guide/adding-tools.md": {
-      "sha": "df884d49b2effdbbbfa2689f1956cb151a6b2159",
-      "last_updated": "2026-11-30T22:13:35.788229+00:00"
+      "sha": "a046d441357ba962243ad5b041562592a8c91b9c",
+      "last_updated": "2026-12-02T14:58:45.171379+00:00"
     },
     "developer-guide/agent-loop.md": {
-      "sha": "cbeb6286157a9a2d4e9b65aabcc941763ba2fab3",
-      "last_updated": "2026-12-01T15:22:03.172983+00:00"
+      "sha": "85283bf787748f6257a29fb46a6b5846412e9ee9",
+      "last_updated": "2026-12-02T14:58:45.396111+00:00"
     },
     "developer-guide/architecture.md": {
-      "sha": "432c522ba014126465e645e66db7d8120712021f",
-      "last_updated": "2026-11-30T22:13:36.221042+00:00"
+      "sha": "d258b993ad235675491c45f939c582a5203b03b8",
+      "last_updated": "2026-12-02T14:58:45.628261+00:00"
     },
     "developer-guide/browser-provider-plugin.md": {
       "sha": "a3b456a06bf3cab8e22c61873ad3e934b21d4eff",
       "last_updated": "2026-11-30T22:13:36.594587+00:00"
     },
     "developer-guide/browser-supervisor.md": {
-      "sha": "0ca2be0ae81b9557dd29ba582264889dd1c6dccd",
-      "last_updated": "2026-11-30T22:13:36.954529+00:00"
+      "sha": "3f08cf842bb48b42d4ed448f92d49d3bc76b01e5",
+      "last_updated": "2026-12-02T14:58:45.946520+00:00"
     },
     "developer-guide/codebase-ownership.md": {
       "sha": "33e3f1ca68c0a82ca9d8d22adcef9f092d4146e6",
@@ -57,12 +57,12 @@
       "last_updated": "2026-11-16T10:51:38.652132+00:00"
     },
     "developer-guide/cron-internals.md": {
-      "sha": "ebc6ef810ed5ecd5149d3d9c43f9b835e8791227",
-      "last_updated": "2026-12-01T15:22:04.480127+00:00"
+      "sha": "6baa8c376d4c2b272b1c01a52ff6bee9863015ae",
+      "last_updated": "2026-12-02T14:58:51.838394+00:00"
     },
     "developer-guide/desktop-plugin-sdk.md": {
-      "sha": "83bc2dce39eeaf9b8cda5d4b0b67a255e15e6d06",
-      "last_updated": "2026-11-26T03:26:28.793671+00:00"
+      "sha": "ca51ec3c1a9383f837d3ad868e2e867788fdd991",
+      "last_updated": "2026-12-02T14:58:52.179091+00:00"
     },
     "developer-guide/egress-internals.md": {
       "sha": "b20f63702a069a384abdac60a135ac777c515931",
@@ -85,20 +85,20 @@
       "last_updated": "2026-11-27T21:00:14.409224+00:00"
     },
     "developer-guide/model-provider-plugin.md": {
-      "sha": "8438c727a89028b09a615503032aad4dea3ba198",
-      "last_updated": "2026-11-29T23:52:08.248133+00:00"
+      "sha": "7f500c6510c4b850723746ab86e0d2786b84649b",
+      "last_updated": "2026-12-02T14:58:52.823681+00:00"
     },
     "developer-guide/plugin-llm-access.md": {
       "sha": "cccb57d8480739e8239d01b1cdd09d69f202593d",
       "last_updated": "2026-11-29T23:52:08.536735+00:00"
     },
     "developer-guide/plugins/index.md": {
-      "sha": "b0d0d7e40447809fab101bf69045cd03a1b34a98",
-      "last_updated": "2026-12-01T15:22:07.108982+00:00"
+      "sha": "d1f1d8f61a13e99369f854e23fb3d3ee8b8ffb5e",
+      "last_updated": "2026-12-02T14:58:53.151309+00:00"
     },
     "developer-guide/programmatic-integration.md": {
-      "sha": "8dffe732d0bcba8b8ff38e9a54bca5890f944ba3",
-      "last_updated": "2026-11-30T22:13:42.956853+00:00"
+      "sha": "e8f4dd4c3a249b13389f83c1166ca89292b7a760",
+      "last_updated": "2026-12-02T14:58:53.795241+00:00"
     },
     "developer-guide/prompt-assembly.md": {
       "sha": "f51608d4bbb2a8a1c4693788bc52cc84df879c76",
@@ -113,20 +113,20 @@
       "last_updated": "2026-09-18T23:08:34.749928+00:00"
     },
     "developer-guide/session-storage.md": {
-      "sha": "6d9dd89a232077f605d23dc6e22141a5e6b4fe5b",
-      "last_updated": "2026-12-01T15:22:07.486593+00:00"
+      "sha": "b8a03341388f197b04947b626c505a17342d560a",
+      "last_updated": "2026-12-02T14:58:54.451709+00:00"
     },
     "developer-guide/subagent-lifecycle-api.md": {
       "sha": "634cf179c2981ca38f531020c54ab80ad3458d1e",
       "last_updated": "2026-11-30T22:13:46.055930+00:00"
     },
     "developer-guide/tools-runtime.md": {
-      "sha": "906f046101e554de70ce8c0940ab8b93a4493e48",
-      "last_updated": "2026-12-01T15:22:08.943650+00:00"
+      "sha": "d07e7a47caaef2abc3a5c6d5447b3e1ce683238a",
+      "last_updated": "2026-12-02T14:58:55.634263+00:00"
     },
     "developer-guide/trajectory-format.md": {
-      "sha": "a07378de35fe6159058ad5926422d45972e17594",
-      "last_updated": "2026-11-16T21:50:51.403123+00:00"
+      "sha": "e22a08bad0dc60bb0b05f3f68fca95acffa8c09c",
+      "last_updated": "2026-12-02T14:58:56.072995+00:00"
     },
     "developer-guide/video-gen-provider-plugin.md": {
       "sha": "1655c39cbed26975e0b558677eb922dabf0964d2",
@@ -189,8 +189,8 @@
       "last_updated": "2026-11-12T17:28:21.523846+00:00"
     },
     "guides/aws-bedrock.md": {
-      "sha": "0fd0cbf8d3c012c9bc413faa3b4f2efd9ad61ebf",
-      "last_updated": "2026-11-14T05:48:31.948768+00:00"
+      "sha": "b24b7507bda328639d774939bedcb20327bcc3ee",
+      "last_updated": "2026-12-02T14:58:56.537498+00:00"
     },
     "guides/azure-foundry.md": {
       "sha": "7f0b4e3c3073a95901e84d03ab88e75dd685205c",
@@ -213,8 +213,8 @@
       "last_updated": "2026-11-26T03:26:32.394017+00:00"
     },
     "guides/desktop-native-signin.md": {
-      "sha": "f8402c8229d3c681ef6c2a6efdc1c1c9a63c353f",
-      "last_updated": "2026-08-25T21:33:30.009184+00:00"
+      "sha": "ab26d75509bdb7d84c5e7f20b86cf0c0f33ca720",
+      "last_updated": "2026-12-02T14:58:57.004151+00:00"
     },
     "guides/github-pr-review-agent.md": {
       "sha": "1d426a1bcbcbb119b3aff26a6b73717afe1a8ebb",
@@ -325,12 +325,12 @@
       "last_updated": "2026-11-28T17:26:22.031821+00:00"
     },
     "integrations/nous-portal.md": {
-      "sha": "34e49a5ef87884526be54facf0dd6964c379bd13",
-      "last_updated": "2026-12-01T15:22:10.261001+00:00"
+      "sha": "08ebcea7ae0933ab626d8d77dcf982196c15a332",
+      "last_updated": "2026-12-02T14:58:57.423898+00:00"
     },
     "integrations/providers.md": {
-      "sha": "cb61c3fb8a05fdb8accb85d23f132b4bd53aad6a",
-      "last_updated": "2026-11-29T17:33:15.809687+00:00"
+      "sha": "e1464b5658d7a54f4e5c8362bcb976344a417113",
+      "last_updated": "2026-12-02T14:58:57.842826+00:00"
     },
     "reference/_category_.json": {
       "sha": "8150d97ad57c8f434b72e9cc65a58abd091787c6",
@@ -341,8 +341,8 @@
       "last_updated": "2026-10-06T05:49:04.022980+00:00"
     },
     "reference/cli-commands.md": {
-      "sha": "efb9aabc77daf49851578c49a6af0bc66bddae45",
-      "last_updated": "2026-12-01T15:22:24.029480+00:00"
+      "sha": "b048bc1905dc5279a8f93735cd654480cee28f99",
+      "last_updated": "2026-12-02T14:58:58.263787+00:00"
     },
     "reference/environment-variables.md": {
       "sha": "403ac68318332fec759904eda622e830d8987da2",
@@ -365,8 +365,8 @@
       "last_updated": "2026-11-07T09:48:56.270356+00:00"
     },
     "reference/profile-commands.md": {
-      "sha": "7baf4a26a3e2e5bea9659f447f18537ed47895c3",
-      "last_updated": "2026-10-12T21:08:01.680086+00:00"
+      "sha": "ce939264d16db72941cbb21a758606a9f1425ca7",
+      "last_updated": "2026-12-02T14:58:58.599362+00:00"
     },
     "reference/skills-catalog.md": {
       "sha": "96d45c9ef334ba80976d97963c6b989dd97084ea",
@@ -397,20 +397,20 @@
       "last_updated": "2026-11-29T17:33:17.044180+00:00"
     },
     "user-guide/configuration.md": {
-      "sha": "fd54461bf5c7a90115e09e35c6876aadef48bf72",
-      "last_updated": "2026-12-01T15:22:24.954715+00:00"
+      "sha": "078f013daf44346361685c838a9df765ef47f970",
+      "last_updated": "2026-12-02T14:58:58.939956+00:00"
     },
     "user-guide/configuring-models.md": {
       "sha": "3e15fe3b8a97ddeaa7bfd996c3fd5f90849770d9",
       "last_updated": "2026-11-04T21:10:26.821566+00:00"
     },
     "user-guide/desktop.md": {
-      "sha": "87acf2d5f7bc452be75050c18ced20ec9bf38f9e",
-      "last_updated": "2026-12-01T15:22:25.365783+00:00"
+      "sha": "9cbe753b93d5525e1c150da644f14983cd79b8ad",
+      "last_updated": "2026-12-02T14:58:59.334639+00:00"
     },
     "user-guide/docker.md": {
-      "sha": "9523763e3c4b1235ef27609c2ed0408beeca57c9",
-      "last_updated": "2026-11-30T22:13:50.193016+00:00"
+      "sha": "187b6f925b5b00a41b6a98f8204f9caa0c4ab369",
+      "last_updated": "2026-12-02T14:58:59.567660+00:00"
     },
     "user-guide/egress/index.md": {
       "sha": "90ccbb8a05e663ba816b4ac1e8bef7bca32eed5b",
@@ -437,8 +437,8 @@
       "last_updated": "2026-10-22T16:56:30.967440+00:00"
     },
     "user-guide/features/browser.md": {
-      "sha": "27c7631900eba834f15d1f5ad8c69637723475a9",
-      "last_updated": "2026-11-13T21:19:35.445411+00:00"
+      "sha": "8bf02815d7cace026caadfb04629892c484d42ef",
+      "last_updated": "2026-12-02T14:58:59.955625+00:00"
     },
     "user-guide/features/built-in-plugins.md": {
       "sha": "e8736ad9104dc283a74976512c67b67c60affcc9",
@@ -449,8 +449,8 @@
       "last_updated": "2026-11-12T06:43:08.370700+00:00"
     },
     "user-guide/features/codex-app-server-runtime.md": {
-      "sha": "2724b3165f970c8abe2f3978da96080e4bb4a42d",
-      "last_updated": "2026-11-29T17:33:17.633864+00:00"
+      "sha": "a3ea20939e2836dfdbe1953231f8f7c692762250",
+      "last_updated": "2026-12-02T14:59:00.277132+00:00"
     },
     "user-guide/features/computer-use.md": {
       "sha": "eadd92f0a82695c078447519654fda2e3454ebb4",
@@ -465,8 +465,8 @@
       "last_updated": "2026-08-09T09:10:27.953058+00:00"
     },
     "user-guide/features/credential-pools.md": {
-      "sha": "3486981a23cba1c16f52bab01dfef06416b70a6b",
-      "last_updated": "2026-12-01T15:22:25.746277+00:00"
+      "sha": "1ce46580976399c36f3979deb8d85230fb6a7d09",
+      "last_updated": "2026-12-02T14:59:00.620697+00:00"
     },
     "user-guide/features/cron.md": {
       "sha": "ed467e9e57f1a746510f521cfc8245f6195d64bc",
@@ -509,8 +509,8 @@
       "last_updated": "2026-10-02T17:42:41.503417+00:00"
     },
     "user-guide/features/hooks.md": {
-      "sha": "5e34cacc260a81747f2ca3c916a84f47459e4e6e",
-      "last_updated": "2026-11-30T22:13:51.504391+00:00"
+      "sha": "3f705ddb35c3951d60dc394f0f960dfe08b2df18",
+      "last_updated": "2026-12-02T14:59:01.239664+00:00"
     },
     "user-guide/features/image-generation.md": {
       "sha": "8f30534b042fb664b01d2378be36003c640da1ca",
@@ -525,16 +525,16 @@
       "last_updated": "2026-10-20T14:12:46.961724+00:00"
     },
     "user-guide/features/kanban.md": {
-      "sha": "36fb07e17f68afc17abbc16ee05acb25e7d56d11",
-      "last_updated": "2026-12-01T15:22:26.949745+00:00"
+      "sha": "e6d8be43f5eced344dccad11aeab3e4c2e7e612c",
+      "last_updated": "2026-12-02T14:59:01.475125+00:00"
     },
     "user-guide/features/lsp.md": {
       "sha": "d580741915982a10bd08f2585ec681a6512df8fa",
       "last_updated": "2026-10-17T20:23:05.796944+00:00"
     },
     "user-guide/features/mcp.md": {
-      "sha": "bee9a006de58ac16bc09ed3352774f46a02587e6",
-      "last_updated": "2026-11-29T06:45:27.092961+00:00"
+      "sha": "be75e1d6c065b6144dde540eec76fcb113c2563d",
+      "last_updated": "2026-12-02T14:59:01.844395+00:00"
     },
     "user-guide/features/memory-providers.md": {
       "sha": "dad9f13df0a18d6b6fa6e2cd5b6a996d3c5b0338",
@@ -561,8 +561,8 @@
       "last_updated": "2026-11-29T17:33:18.831883+00:00"
     },
     "user-guide/features/plugins.md": {
-      "sha": "c672da333ff0da36c99c987c2ac49b4c73d8c63f",
-      "last_updated": "2026-11-27T21:00:15.961565+00:00"
+      "sha": "83355f7129e0ae2c10c138d3301ce426d71149c4",
+      "last_updated": "2026-12-02T14:59:02.250584+00:00"
     },
     "user-guide/features/provider-routing.md": {
       "sha": "cb6658b693d5d20483aedffb4a249cd5b366863d",
@@ -589,12 +589,12 @@
       "last_updated": "2026-10-23T11:20:33.621117+00:00"
     },
     "user-guide/features/tool-search.md": {
-      "sha": "b8b86eafb05d66ec6f8caa352cf15ab413694ec2",
-      "last_updated": "2026-11-30T22:13:51.918638+00:00"
+      "sha": "7712ac9d8ed6124e6ef57731d1dc9e2d7a1f2866",
+      "last_updated": "2026-12-02T14:59:02.641860+00:00"
     },
     "user-guide/features/tools.md": {
-      "sha": "7f1bc28a190013a0708ce5a32911a5f5ca0e0cb5",
-      "last_updated": "2026-11-13T21:19:36.314787+00:00"
+      "sha": "f83a1ae4e2533e6f1a23b4c346bb82f680bfaf2e",
+      "last_updated": "2026-12-02T14:59:02.987242+00:00"
     },
     "user-guide/features/tts.md": {
       "sha": "65ef8c302e208c55492f4c1ea791bd16a8502e62",
@@ -613,8 +613,8 @@
       "last_updated": "2026-09-25T04:23:19.154246+00:00"
     },
     "user-guide/features/web-dashboard.md": {
-      "sha": "5698511bb73b42c735a31d777549bd2fb09e6677",
-      "last_updated": "2026-12-01T15:22:27.799666+00:00"
+      "sha": "c6db37bee36567d42cccb8f15f97310e8ef58096",
+      "last_updated": "2026-12-02T14:59:03.224743+00:00"
     },
     "user-guide/features/web-search.md": {
       "sha": "1288ee9e391d6030261ecdaa456021ed935d01af",
@@ -677,8 +677,8 @@
       "last_updated": "2026-10-11T05:08:54.673849+00:00"
     },
     "user-guide/messaging/index.md": {
-      "sha": "471083ebaeca2523c492d2fbcf5b89850648ee5f",
-      "last_updated": "2026-12-01T15:22:28.221571+00:00"
+      "sha": "2a5c235aa3c806e5cee38bbf529f9e60640b4cef",
+      "last_updated": "2026-12-02T14:59:03.558757+00:00"
     },
     "user-guide/messaging/irc.md": {
       "sha": "4fd21061621fc5e44a64222b7813561b41b28dd9",
@@ -773,8 +773,8 @@
       "last_updated": "2026-11-29T06:45:29.008499+00:00"
     },
     "user-guide/messaging/whatsapp.md": {
-      "sha": "2063ca407f7376e166ac6f33987bed0615978cdf",
-      "last_updated": "2026-11-13T21:19:38.975501+00:00"
+      "sha": "a76aa34cbf3dde8cdfdff265860ce0d5ef12c76f",
+      "last_updated": "2026-12-02T14:59:03.996393+00:00"
     },
     "user-guide/messaging/yuanbao.md": {
       "sha": "bd81fa960564820984a26d509c9401a9b1b488ea",
@@ -789,20 +789,20 @@
       "last_updated": "2026-11-14T05:48:37.262395+00:00"
     },
     "user-guide/profiles.md": {
-      "sha": "9cbe6877e3af3abdad81b7960d299591290fe685",
-      "last_updated": "2026-11-13T14:28:13.665005+00:00"
+      "sha": "36b284b006a1f58895678df36c88fc11e052a339",
+      "last_updated": "2026-12-02T14:59:04.748139+00:00"
     },
     "user-guide/secrets/bitwarden.md": {
-      "sha": "4baa3f27dd584086db3a55bbe9454a04f4ed3c31",
-      "last_updated": "2026-11-13T21:19:39.575078+00:00"
+      "sha": "64ec7cdcf6523c7159371dbe2c0f045459836de5",
+      "last_updated": "2026-12-02T14:59:05.188014+00:00"
     },
     "user-guide/secrets/command.md": {
       "sha": "002e95c604e66c8e273d8ca5eb3b885e80708f16",
       "last_updated": "2026-09-18T23:09:18.685819+00:00"
     },
     "user-guide/secrets/index.md": {
-      "sha": "102b5450ee6b6df53020191c3aa91c7b014acc5a",
-      "last_updated": "2026-09-18T23:09:19.079349+00:00"
+      "sha": "34a6c21f5b81cd15040d0045026bcad300842a56",
+      "last_updated": "2026-12-02T14:59:05.708853+00:00"
     },
     "user-guide/secrets/onepassword.md": {
       "sha": "f945e6b2b88d42dfe30b883f7de03532fafa5bb4",
@@ -813,8 +813,8 @@
       "last_updated": "2026-12-01T15:22:28.936379+00:00"
     },
     "user-guide/sessions.md": {
-      "sha": "b131a845ae0ad6780ba6e6169e6eebdb16cf56a2",
-      "last_updated": "2026-12-01T15:22:29.323879+00:00"
+      "sha": "3af7328a1385ec8a2556fb06f9a001aa4d158c74",
+      "last_updated": "2026-12-02T14:59:05.944529+00:00"
     },
     "user-guide/skills/bundled/apple/apple-apple-notes.md": {
       "sha": "d845e5b31985bb38ddf388f816a66993f4d3f177",
@@ -845,8 +845,8 @@
       "last_updated": "2026-10-23T11:20:36.982302+00:00"
     },
     "user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-hermes-agent.md": {
-      "sha": "140220925f4318c434094e6c53190dae1d35f296",
-      "last_updated": "2026-11-02T21:35:45.988906+00:00"
+      "sha": "5679cf850dec9113475fe0e3bbe5c695d7d61188",
+      "last_updated": "2026-12-02T14:59:06.305662+00:00"
     },
     "user-guide/skills/bundled/creative/creative-architecture-diagram.md": {
       "sha": "977316e40fbc4f207c2ba2a42d8fec8b904063d4",
@@ -1373,8 +1373,8 @@
       "last_updated": "2026-11-29T17:33:18.537087+00:00"
     },
     "user-guide/multi-connection-desktop.md": {
-      "sha": "c1bf02e9de3ef92cb9811dd8900cf1d2bdacd290",
-      "last_updated": "2026-11-08T05:28:51.961057+00:00"
+      "sha": "e13c58f3be439a920e12ab75d992ee7e942970ca",
+      "last_updated": "2026-12-02T14:59:04.408013+00:00"
     },
     "user-guide/skills/optional/creative/creative-draw-your-font.md": {
       "sha": "a55080b1a2d39f51d2cb8a0f5ab649e4071325d2",
@@ -1517,8 +1517,8 @@
       "last_updated": "2026-11-26T16:40:53.250436+00:00"
     },
     "user-guide/features/credential-vault.md": {
-      "sha": "6dc88c439133b0678f79f249c96e136989ee8ce6",
-      "last_updated": "2026-11-20T02:09:36.262295+00:00"
+      "sha": "24847cce9e6694ceff3bff22f0f2e99f1074b5b7",
+      "last_updated": "2026-12-02T14:59:00.999123+00:00"
     },
     "user-guide/skills/optional/creative/creative-archify.md": {
       "sha": "aaca38c574ae1c32ca70b31baa2ae17fedd61e3a",
@@ -1549,12 +1549,12 @@
       "last_updated": "2026-11-29T17:33:13.672057+00:00"
     },
     "developer-guide/chronos-managed-cron-contract.md": {
-      "sha": "ecacccb2a78c9030e5ec69653bd94f0e945f9a88",
-      "last_updated": "2026-12-01T15:22:03.494109+00:00"
+      "sha": "64cadfbd7afcd12ce0190fe7589892f8eef39047",
+      "last_updated": "2026-12-02T14:58:46.324444+00:00"
     },
     "developer-guide/gateway-monitoring.md": {
-      "sha": "49d07f2073a808f9bfd38e835b3b02733c0f7a57",
-      "last_updated": "2026-12-01T15:22:05.863928+00:00"
+      "sha": "bbdcb57cb3481455d88aafedf93d9f684d62ffa2",
+      "last_updated": "2026-12-02T14:58:52.500583+00:00"
     },
     "developer-guide/gateway-session-lifecycle.md": {
       "sha": "2c09123585d64de1471018b611d5007783a682fe",
@@ -1581,8 +1581,8 @@
       "last_updated": "2026-11-09T11:10:33.243466+00:00"
     },
     "developer-guide/relay-shared-metrics.md": {
-      "sha": "018160396a9ea6fe3abcee064419f0bb104d9cff",
-      "last_updated": "2026-11-29T17:33:15.524068+00:00"
+      "sha": "7d13da62f5b3012380f031861aef6a7ec95d0c64",
+      "last_updated": "2026-12-02T14:58:54.117461+00:00"
     },
     "developer-guide/state-db-recovery.md": {
       "sha": "cb70aaae1e7af943e51e2b78e2cccbc8abdfae91",
@@ -1649,12 +1649,12 @@
       "last_updated": "2026-11-29T23:52:09.354585+00:00"
     },
     "developer-guide/source-update-completion.md": {
-      "sha": "c5f282b5ce269ec13ce0b012756ae58c279fecab",
-      "last_updated": "2026-12-01T15:22:07.817158+00:00"
+      "sha": "76c35a516261d5659adb3761bbd883d777d08eb3",
+      "last_updated": "2026-12-02T14:58:54.838270+00:00"
     },
     "developer-guide/stable-releases.md": {
-      "sha": "5bb810896fc1f6759e7eb0f94bf8afd23a4272f1",
-      "last_updated": "2026-12-01T15:22:08.184535+00:00"
+      "sha": "48d07871238fbd6ac2b009d35c00994ffc2f3421",
+      "last_updated": "2026-12-02T14:58:55.255193+00:00"
     },
     "reference/package-management.md": {
       "sha": "0213fd0d45dc295627ba1746d85f9f39d63df804",
@@ -1765,8 +1765,8 @@
       "last_updated": "2026-11-05T17:14:14.194942+00:00"
     },
     "developer-guide/plugins/public-api.md": {
-      "sha": "01ee7749d6d810e77dc4432ea2fcbfbfd9db0151",
-      "last_updated": "2026-11-30T22:13:42.256277+00:00"
+      "sha": "fcb5e010e5f4ec2427e558c5b187e22dce444d83",
+      "last_updated": "2026-12-02T14:58:53.487504+00:00"
     },
     "developer-guide/gateway-ssh-clients.md": {
       "sha": "a0525e5d143964cc9da7a2f0ab9762b126c185e0",
@@ -1781,7 +1781,7 @@
       "last_updated": "2026-11-18T11:23:42.427009+00:00"
     }
   },
-  "last_updated": "2026-12-01T15:22:29.531714+00:00",
+  "last_updated": "2026-12-02T14:59:06.513438+00:00",
   "source": {
     "owner": "NousResearch",
     "repo": "hermes-agent",
