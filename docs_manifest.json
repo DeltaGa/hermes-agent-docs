@@ -49,8 +49,8 @@
       "last_updated": "2026-11-18T11:23:38.163595+00:00"
     },
     "developer-guide/contributing.md": {
-      "sha": "21db9dd6cce94e96180c96f8f324fe3d2a545780",
-      "last_updated": "2026-12-01T15:22:03.995290+00:00"
+      "sha": "b601beaccf6ec74ed3eb3d6a00d3f92dd01c037b",
+      "last_updated": "2026-12-03T17:11:10.061435+00:00"
     },
     "developer-guide/creating-skills.md": {
       "sha": "46247a0d615e0ae54b9bd2f02254634cdb9b48ad",
@@ -73,16 +73,16 @@
       "last_updated": "2026-09-25T04:22:59.917100+00:00"
     },
     "developer-guide/gateway-internals.md": {
-      "sha": "a2dbd3569b98278ef9f9024af4d383d335ffd7dc",
-      "last_updated": "2026-12-01T15:22:05.351324+00:00"
+      "sha": "50c1f68bc4af128c3322cdf17f205743c3ace31b",
+      "last_updated": "2026-12-03T17:11:10.802261+00:00"
     },
     "developer-guide/image-gen-provider-plugin.md": {
       "sha": "411f9f9f7f7545b18b8d6479061f7c717ddc5090",
       "last_updated": "2026-11-18T20:15:37.946199+00:00"
     },
     "developer-guide/memory-provider-plugin.md": {
-      "sha": "83282891cb5521cf059cd797a298cd2dc9af9422",
-      "last_updated": "2026-11-27T21:00:14.409224+00:00"
+      "sha": "db2af93dd1a3779eabacd1aeef9ee249efc2c11a",
+      "last_updated": "2026-12-03T17:11:36.194635+00:00"
     },
     "developer-guide/model-provider-plugin.md": {
       "sha": "7f500c6510c4b850723746ab86e0d2786b84649b",
@@ -93,8 +93,8 @@
       "last_updated": "2026-11-29T23:52:08.536735+00:00"
     },
     "developer-guide/plugins/index.md": {
-      "sha": "d1f1d8f61a13e99369f854e23fb3d3ee8b8ffb5e",
-      "last_updated": "2026-12-02T14:58:53.151309+00:00"
+      "sha": "844661a419208923de80d2f8d4b97b9538de0d9a",
+      "last_updated": "2026-12-03T17:11:37.010035+00:00"
     },
     "developer-guide/programmatic-integration.md": {
       "sha": "e8f4dd4c3a249b13389f83c1166ca89292b7a760",
@@ -169,8 +169,8 @@
       "last_updated": "2026-12-01T15:22:09.394567+00:00"
     },
     "getting-started/updating.md": {
-      "sha": "5483250dbc3c7f89b53e1c213967f04c2d663549",
-      "last_updated": "2026-12-01T15:22:09.930060+00:00"
+      "sha": "0ceb915183e3299811eb6fff786312bab5bd9c24",
+      "last_updated": "2026-12-03T17:11:38.289497+00:00"
     },
     "guides/_category_.json": {
       "sha": "6d1d2f0b9ec098f749715dd4deebc4d4b753b610",
@@ -341,20 +341,20 @@
       "last_updated": "2026-10-06T05:49:04.022980+00:00"
     },
     "reference/cli-commands.md": {
-      "sha": "b048bc1905dc5279a8f93735cd654480cee28f99",
-      "last_updated": "2026-12-02T14:58:58.263787+00:00"
+      "sha": "ee660be741e7d7bb5fc5ae25e89bda8b38e0870d",
+      "last_updated": "2026-12-03T17:11:39.083183+00:00"
     },
     "reference/environment-variables.md": {
-      "sha": "403ac68318332fec759904eda622e830d8987da2",
-      "last_updated": "2026-12-01T15:22:24.363563+00:00"
+      "sha": "a92ce0da97c6167b82e85acde4e17122fc4d951e",
+      "last_updated": "2026-12-03T17:11:39.785603+00:00"
     },
     "reference/faq.md": {
       "sha": "9561066de46934b79211aec81089375815aaa79d",
       "last_updated": "2026-11-29T06:45:24.124918+00:00"
     },
     "reference/mcp-config-reference.md": {
-      "sha": "89f34115235d2f67322bae40ee6fda85b4fd16a5",
-      "last_updated": "2026-11-29T06:45:24.385087+00:00"
+      "sha": "063d158ffaf9e24bf566498b0c92298e78b2e55d",
+      "last_updated": "2026-12-03T17:11:40.343689+00:00"
     },
     "reference/model-catalog.md": {
       "sha": "19ee831a2d9c12968411f854d12e6a2ade369558",
@@ -377,12 +377,12 @@
       "last_updated": "2026-11-29T17:33:16.739365+00:00"
     },
     "reference/tools-reference.md": {
-      "sha": "d5ac1168894465fad4420fae669dc038ac8e4195",
-      "last_updated": "2026-11-29T06:45:25.212632+00:00"
+      "sha": "dfb32c6ed141b4d2123bd84757d23bb9665ea8dd",
+      "last_updated": "2026-12-03T17:11:40.977627+00:00"
     },
     "reference/toolsets-reference.md": {
-      "sha": "a4ecb9145dfb2490c92618881103335bee4ba831",
-      "last_updated": "2026-11-29T06:45:25.486030+00:00"
+      "sha": "ebcdcd353f618d0c49cbd3ba7bdb42a20660032e",
+      "last_updated": "2026-12-03T17:11:41.489422+00:00"
     },
     "user-guide/_category_.json": {
       "sha": "7911fa56fec15dafb51ceb520070a85fadf7addc",
@@ -405,8 +405,8 @@
       "last_updated": "2026-11-04T21:10:26.821566+00:00"
     },
     "user-guide/desktop.md": {
-      "sha": "9cbe753b93d5525e1c150da644f14983cd79b8ad",
-      "last_updated": "2026-12-02T14:58:59.334639+00:00"
+      "sha": "7a4d68beeda030220f7a9f266524ff023d259a37",
+      "last_updated": "2026-12-03T17:11:41.912048+00:00"
     },
     "user-guide/docker.md": {
       "sha": "187b6f925b5b00a41b6a98f8204f9caa0c4ab369",
@@ -465,8 +465,8 @@
       "last_updated": "2026-08-09T09:10:27.953058+00:00"
     },
     "user-guide/features/credential-pools.md": {
-      "sha": "1ce46580976399c36f3979deb8d85230fb6a7d09",
-      "last_updated": "2026-12-02T14:59:00.620697+00:00"
+      "sha": "478f6e0e543ef34d2aff2034ee9effd6ea147fde",
+      "last_updated": "2026-12-03T17:11:42.487790+00:00"
     },
     "user-guide/features/cron.md": {
       "sha": "ed467e9e57f1a746510f521cfc8245f6195d64bc",
@@ -533,8 +533,8 @@
       "last_updated": "2026-10-17T20:23:05.796944+00:00"
     },
     "user-guide/features/mcp.md": {
-      "sha": "be75e1d6c065b6144dde540eec76fcb113c2563d",
-      "last_updated": "2026-12-02T14:59:01.844395+00:00"
+      "sha": "03d09cb2e94b005a65a3f8c1631cf404feac9f77",
+      "last_updated": "2026-12-03T17:11:42.796001+00:00"
     },
     "user-guide/features/memory-providers.md": {
       "sha": "dad9f13df0a18d6b6fa6e2cd5b6a996d3c5b0338",
@@ -613,8 +613,8 @@
       "last_updated": "2026-09-25T04:23:19.154246+00:00"
     },
     "user-guide/features/web-dashboard.md": {
-      "sha": "c6db37bee36567d42cccb8f15f97310e8ef58096",
-      "last_updated": "2026-12-02T14:59:03.224743+00:00"
+      "sha": "82cac7b14ce18dd6667a32e66686783f6ad59c56",
+      "last_updated": "2026-12-03T17:11:43.376434+00:00"
     },
     "user-guide/features/web-search.md": {
       "sha": "1288ee9e391d6030261ecdaa456021ed935d01af",
@@ -845,8 +845,8 @@
       "last_updated": "2026-10-23T11:20:36.982302+00:00"
     },
     "user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-hermes-agent.md": {
-      "sha": "5679cf850dec9113475fe0e3bbe5c695d7d61188",
-      "last_updated": "2026-12-02T14:59:06.305662+00:00"
+      "sha": "3b8fb28b9154fb0241f24e9a8cda8170f160e000",
+      "last_updated": "2026-12-03T17:11:43.768418+00:00"
     },
     "user-guide/skills/bundled/creative/creative-architecture-diagram.md": {
       "sha": "977316e40fbc4f207c2ba2a42d8fec8b904063d4",
@@ -1053,8 +1053,8 @@
       "last_updated": "2026-09-20T20:36:32.540381+00:00"
     },
     "user-guide/skills/optional/creative/creative-unreal-mcp.md": {
-      "sha": "8590766ed7a0bbcd33d515aea421d44c488c0341",
-      "last_updated": "2026-10-04T12:05:59.441473+00:00"
+      "sha": "12f5b61676440ef08d2b08ecbee95f30caeb6066",
+      "last_updated": "2026-12-03T17:11:44.204485+00:00"
     },
     "user-guide/skills/optional/data-science/data-science-jupyter-notebook.md": {
       "sha": "5c059ab7959a7c4363c09609ebed75031300c9be",
@@ -1581,8 +1581,8 @@
       "last_updated": "2026-11-09T11:10:33.243466+00:00"
     },
     "developer-guide/relay-shared-metrics.md": {
-      "sha": "7d13da62f5b3012380f031861aef6a7ec95d0c64",
-      "last_updated": "2026-12-02T14:58:54.117461+00:00"
+      "sha": "a23a8cb13168b103aa4f5c1cf63bd275082547aa",
+      "last_updated": "2026-12-03T17:11:37.894584+00:00"
     },
     "developer-guide/state-db-recovery.md": {
       "sha": "cb70aaae1e7af943e51e2b78e2cccbc8abdfae91",
@@ -1765,8 +1765,8 @@
       "last_updated": "2026-11-05T17:14:14.194942+00:00"
     },
     "developer-guide/plugins/public-api.md": {
-      "sha": "fcb5e010e5f4ec2427e558c5b187e22dce444d83",
-      "last_updated": "2026-12-02T14:58:53.487504+00:00"
+      "sha": "a269e2b37ae55c25479101c66dcc8501984d9ca5",
+      "last_updated": "2026-12-03T17:11:37.509708+00:00"
     },
     "developer-guide/gateway-ssh-clients.md": {
       "sha": "a0525e5d143964cc9da7a2f0ab9762b126c185e0",
@@ -1781,7 +1781,7 @@
       "last_updated": "2026-11-18T11:23:42.427009+00:00"
     }
   },
-  "last_updated": "2026-12-02T14:59:06.513438+00:00",
+  "last_updated": "2026-12-03T17:11:44.417182+00:00",
   "source": {
     "owner": "NousResearch",
     "repo": "hermes-agent",
