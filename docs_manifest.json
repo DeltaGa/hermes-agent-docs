@@ -61,8 +61,8 @@
       "last_updated": "2026-12-02T14:58:51.838394+00:00"
     },
     "developer-guide/desktop-plugin-sdk.md": {
-      "sha": "ca51ec3c1a9383f837d3ad868e2e867788fdd991",
-      "last_updated": "2026-12-02T14:58:52.179091+00:00"
+      "sha": "fa54dae0360545e6f51981f1e3596eb7e0454943",
+      "last_updated": "2026-12-05T20:10:53.134275+00:00"
     },
     "developer-guide/egress-internals.md": {
       "sha": "b20f63702a069a384abdac60a135ac777c515931",
@@ -405,8 +405,8 @@
       "last_updated": "2026-12-05T11:40:36.147225+00:00"
     },
     "user-guide/desktop.md": {
-      "sha": "7a4d68beeda030220f7a9f266524ff023d259a37",
-      "last_updated": "2026-12-03T17:11:41.912048+00:00"
+      "sha": "3d5c7b873caf277b1e804b31e2a1a5dece2dda64",
+      "last_updated": "2026-12-05T20:10:54.336672+00:00"
     },
     "user-guide/docker.md": {
       "sha": "75200a71afb8a19b6dc16a48d84e97e9844e8f2d",
@@ -789,8 +789,8 @@
       "last_updated": "2026-11-14T05:48:37.262395+00:00"
     },
     "user-guide/profiles.md": {
-      "sha": "36b284b006a1f58895678df36c88fc11e052a339",
-      "last_updated": "2026-12-02T14:59:04.748139+00:00"
+      "sha": "30490cbb636b19d144f4f7044e2e19670236ca04",
+      "last_updated": "2026-12-05T20:10:54.659864+00:00"
     },
     "user-guide/secrets/bitwarden.md": {
       "sha": "64ec7cdcf6523c7159371dbe2c0f045459836de5",
@@ -845,8 +845,8 @@
       "last_updated": "2026-10-23T11:20:36.982302+00:00"
     },
     "user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-hermes-agent.md": {
-      "sha": "3b8fb28b9154fb0241f24e9a8cda8170f160e000",
-      "last_updated": "2026-12-03T17:11:43.768418+00:00"
+      "sha": "04ed1d3a6451720bfaad31f379053dd009ee4bb3",
+      "last_updated": "2026-12-05T20:10:55.013185+00:00"
     },
     "user-guide/skills/bundled/creative/creative-architecture-diagram.md": {
       "sha": "977316e40fbc4f207c2ba2a42d8fec8b904063d4",
@@ -1385,8 +1385,8 @@
       "last_updated": "2026-09-20T20:36:31.267388+00:00"
     },
     "user-guide/bot-mode.md": {
-      "sha": "297a2603c50f5ce3555743b6f0dfdd0050871d7d",
-      "last_updated": "2026-11-14T19:49:57.956807+00:00"
+      "sha": "4590d144cbbdb10d0ac21898cf0db3e088a32da0",
+      "last_updated": "2026-12-05T20:10:53.983139+00:00"
     },
     "reference/cli-symbols.md": {
       "sha": "a4881bbfd7d33b1fa8345a581ab0a05840084bbb",
@@ -1581,8 +1581,8 @@
       "last_updated": "2026-11-09T11:10:33.243466+00:00"
     },
     "developer-guide/relay-shared-metrics.md": {
-      "sha": "a23a8cb13168b103aa4f5c1cf63bd275082547aa",
-      "last_updated": "2026-12-03T17:11:37.894584+00:00"
+      "sha": "e7a08c73be3d5ae5215011ac35d6451769b5d079",
+      "last_updated": "2026-12-05T20:10:53.629002+00:00"
     },
     "developer-guide/state-db-recovery.md": {
       "sha": "cb70aaae1e7af943e51e2b78e2cccbc8abdfae91",
@@ -1781,7 +1781,7 @@
       "last_updated": "2026-11-18T11:23:42.427009+00:00"
     }
   },
-  "last_updated": "2026-12-05T11:40:37.246827+00:00",
+  "last_updated": "2026-12-05T20:10:55.219755+00:00",
   "source": {
     "owner": "NousResearch",
     "repo": "hermes-agent",
