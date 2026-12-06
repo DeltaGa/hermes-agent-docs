@@ -81,8 +81,8 @@
       "last_updated": "2026-11-18T20:15:37.946199+00:00"
     },
     "developer-guide/memory-provider-plugin.md": {
-      "sha": "db2af93dd1a3779eabacd1aeef9ee249efc2c11a",
-      "last_updated": "2026-12-03T17:11:36.194635+00:00"
+      "sha": "6e5c0ddbe708e97dfe09a39743255c7e36cee1ef",
+      "last_updated": "2026-12-06T20:11:23.483343+00:00"
     },
     "developer-guide/model-provider-plugin.md": {
       "sha": "7f500c6510c4b850723746ab86e0d2786b84649b",
@@ -93,8 +93,8 @@
       "last_updated": "2026-11-29T23:52:08.536735+00:00"
     },
     "developer-guide/plugins/index.md": {
-      "sha": "1f47ab8ab511cc63e6c270f75e43c77edbcf4cb2",
-      "last_updated": "2026-12-04T20:34:18.182530+00:00"
+      "sha": "dd502855cff6f3963e837af3c0c8c80ef7486798",
+      "last_updated": "2026-12-06T20:11:23.950829+00:00"
     },
     "developer-guide/programmatic-integration.md": {
       "sha": "74dfb6fa7159f36b8d12863e7cde42bc74258275",
@@ -169,8 +169,8 @@
       "last_updated": "2026-12-01T15:22:09.394567+00:00"
     },
     "getting-started/updating.md": {
-      "sha": "8c2e68be2229116ff2f1b9a79d798addf1226275",
-      "last_updated": "2026-12-04T09:33:39.243076+00:00"
+      "sha": "a9ac3e5a90fffdecc8031e1750900b67cb479533",
+      "last_updated": "2026-12-06T20:11:24.985758+00:00"
     },
     "guides/_category_.json": {
       "sha": "6d1d2f0b9ec098f749715dd4deebc4d4b753b610",
@@ -341,8 +341,8 @@
       "last_updated": "2026-10-06T05:49:04.022980+00:00"
     },
     "reference/cli-commands.md": {
-      "sha": "668af7eb43206a576b1674c20ad586165288e5a1",
-      "last_updated": "2026-12-05T11:40:35.237624+00:00"
+      "sha": "f83b7a120b7f0ede62b7d7e66d608a5d439ea63a",
+      "last_updated": "2026-12-06T20:11:25.409934+00:00"
     },
     "reference/environment-variables.md": {
       "sha": "a92ce0da97c6167b82e85acde4e17122fc4d951e",
@@ -561,8 +561,8 @@
       "last_updated": "2026-11-29T17:33:18.831883+00:00"
     },
     "user-guide/features/plugins.md": {
-      "sha": "8b00a5a7d50c0532f0a8652a7e7e3e90cbbcf72c",
-      "last_updated": "2026-12-04T09:33:41.588950+00:00"
+      "sha": "b3bc94b2780df6f62aca93911f2fa10e65d1298d",
+      "last_updated": "2026-12-06T20:11:25.807647+00:00"
     },
     "user-guide/features/provider-routing.md": {
       "sha": "cb6658b693d5d20483aedffb4a249cd5b366863d",
@@ -809,8 +809,8 @@
       "last_updated": "2026-11-13T21:19:39.892032+00:00"
     },
     "user-guide/security.md": {
-      "sha": "3530db44a9c567db5b3607ae081ef1728a366d0e",
-      "last_updated": "2026-12-04T09:33:43.276640+00:00"
+      "sha": "9f0de506318692e7c959dcc1f6590fb18c4126d4",
+      "last_updated": "2026-12-06T20:11:26.162995+00:00"
     },
     "user-guide/sessions.md": {
       "sha": "2d6cb107b7d1bc217d7c3f3b86b3fdce47a2caa2",
@@ -1493,8 +1493,8 @@
       "last_updated": "2026-12-04T09:33:42.380561+00:00"
     },
     "developer-guide/cli-internals.md": {
-      "sha": "510507aa2bf296c9000b7d27fa0fc308c7f9d601",
-      "last_updated": "2026-10-23T21:14:12.792489+00:00"
+      "sha": "47040fa8c039a1ec48b796fea63dff5ffbe2e0d7",
+      "last_updated": "2026-12-06T20:11:23.129817+00:00"
     },
     "developer-guide/completion-backlog-delivery.md": {
       "sha": "f52a6c95b489cc8e6af2e332db635eff548b754b",
@@ -1649,8 +1649,8 @@
       "last_updated": "2026-12-04T20:34:18.459216+00:00"
     },
     "developer-guide/source-update-completion.md": {
-      "sha": "76c35a516261d5659adb3761bbd883d777d08eb3",
-      "last_updated": "2026-12-02T14:58:54.838270+00:00"
+      "sha": "9bd1b6c9a8c3286ec149ebbcf11efa3cfb76a9a8",
+      "last_updated": "2026-12-06T20:11:24.634751+00:00"
     },
     "developer-guide/stable-releases.md": {
       "sha": "7478d34b704e27fdbc9d563f733dd64eea9babb1",
@@ -1765,8 +1765,8 @@
       "last_updated": "2026-11-05T17:14:14.194942+00:00"
     },
     "developer-guide/plugins/public-api.md": {
-      "sha": "a269e2b37ae55c25479101c66dcc8501984d9ca5",
-      "last_updated": "2026-12-03T17:11:37.509708+00:00"
+      "sha": "5c6146f1d7c6f61c261498bc8fb610429a6e6d33",
+      "last_updated": "2026-12-06T20:11:24.281299+00:00"
     },
     "developer-guide/gateway-ssh-clients.md": {
       "sha": "a0525e5d143964cc9da7a2f0ab9762b126c185e0",
@@ -1781,7 +1781,7 @@
       "last_updated": "2026-11-18T11:23:42.427009+00:00"
     }
   },
-  "last_updated": "2026-12-06T11:37:37.658395+00:00",
+  "last_updated": "2026-12-06T20:11:26.368328+00:00",
   "source": {
     "owner": "NousResearch",
     "repo": "hermes-agent",
