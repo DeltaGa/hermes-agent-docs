@@ -21,8 +21,8 @@
       "last_updated": "2026-12-02T14:58:45.171379+00:00"
     },
     "developer-guide/agent-loop.md": {
-      "sha": "85283bf787748f6257a29fb46a6b5846412e9ee9",
-      "last_updated": "2026-12-02T14:58:45.396111+00:00"
+      "sha": "296e3da51e4e664c2240d06f0eac9c8fdde0abac",
+      "last_updated": "2026-12-06T02:11:26.217689+00:00"
     },
     "developer-guide/architecture.md": {
       "sha": "d258b993ad235675491c45f939c582a5203b03b8",
@@ -209,8 +209,8 @@
       "last_updated": "2026-09-20T20:35:54.923674+00:00"
     },
     "guides/delegation-patterns.md": {
-      "sha": "44c402ab41e3d5a3bdc7cb0e25bc58b3442f403e",
-      "last_updated": "2026-11-26T03:26:32.394017+00:00"
+      "sha": "8e5edc34abc6796de5e074d87d6978fc9480a16e",
+      "last_updated": "2026-12-06T02:11:26.487208+00:00"
     },
     "guides/desktop-native-signin.md": {
       "sha": "ab26d75509bdb7d84c5e7f20b86cf0c0f33ca720",
@@ -397,8 +397,8 @@
       "last_updated": "2026-11-29T17:33:17.044180+00:00"
     },
     "user-guide/configuration.md": {
-      "sha": "3eea4e84e3114ebf74edd6a5258a30b6a5821689",
-      "last_updated": "2026-12-05T11:40:35.852196+00:00"
+      "sha": "dd5df1e12e3a07e25b2372a82896019d32da1817",
+      "last_updated": "2026-12-06T02:11:26.708219+00:00"
     },
     "user-guide/configuring-models.md": {
       "sha": "ace0a250cc1f17ed7e73fd7ac338a546548ad5c9",
@@ -477,8 +477,8 @@
       "last_updated": "2026-11-14T19:49:58.559733+00:00"
     },
     "user-guide/features/delegation.md": {
-      "sha": "a4607cd000a70be9f7bc8a2f3a7ed219e8a3d1e6",
-      "last_updated": "2026-11-30T22:13:50.889865+00:00"
+      "sha": "cda7ffa6b93d0718d5fea265f8cc378e72830d3f",
+      "last_updated": "2026-12-06T02:11:26.992529+00:00"
     },
     "user-guide/features/deliverable-mode.md": {
       "sha": "dc35c889ed271984b799f9303be379b690ceafee",
@@ -613,8 +613,8 @@
       "last_updated": "2026-09-25T04:23:19.154246+00:00"
     },
     "user-guide/features/web-dashboard.md": {
-      "sha": "fca7ad7277674723962601b7c0579d5762b3de47",
-      "last_updated": "2026-12-05T11:40:37.038169+00:00"
+      "sha": "49ea915b217609339c195c32b527b85f160cffeb",
+      "last_updated": "2026-12-06T02:11:27.567300+00:00"
     },
     "user-guide/features/web-search.md": {
       "sha": "1288ee9e391d6030261ecdaa456021ed935d01af",
@@ -1369,8 +1369,8 @@
       "last_updated": "2026-08-09T09:12:00.935420+00:00"
     },
     "user-guide/features/loops.md": {
-      "sha": "7f92b3ae810bd126fd84eb4a94642f152dd3de99",
-      "last_updated": "2026-11-29T17:33:18.537087+00:00"
+      "sha": "831d5758c9b4004b4099832ded3a382881d67400",
+      "last_updated": "2026-12-06T02:11:27.267751+00:00"
     },
     "user-guide/multi-connection-desktop.md": {
       "sha": "e13c58f3be439a920e12ab75d992ee7e942970ca",
@@ -1781,7 +1781,7 @@
       "last_updated": "2026-11-18T11:23:42.427009+00:00"
     }
   },
-  "last_updated": "2026-12-05T20:10:55.219755+00:00",
+  "last_updated": "2026-12-06T02:11:27.772574+00:00",
   "source": {
     "owner": "NousResearch",
     "repo": "hermes-agent",
