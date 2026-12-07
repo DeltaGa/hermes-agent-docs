@@ -97,8 +97,8 @@
       "last_updated": "2026-12-06T20:11:23.950829+00:00"
     },
     "developer-guide/programmatic-integration.md": {
-      "sha": "74dfb6fa7159f36b8d12863e7cde42bc74258275",
-      "last_updated": "2026-12-06T11:37:35.313021+00:00"
+      "sha": "a2966eee518bed2137e8a7d8b1a1f43698007fe9",
+      "last_updated": "2026-12-07T12:56:48.521280+00:00"
     },
     "developer-guide/prompt-assembly.md": {
       "sha": "f51608d4bbb2a8a1c4693788bc52cc84df879c76",
@@ -397,8 +397,8 @@
       "last_updated": "2026-11-29T17:33:17.044180+00:00"
     },
     "user-guide/configuration.md": {
-      "sha": "dd5df1e12e3a07e25b2372a82896019d32da1817",
-      "last_updated": "2026-12-06T02:11:26.708219+00:00"
+      "sha": "1bfa2388c68a329a4c30f4b75ec66c233beea579",
+      "last_updated": "2026-12-07T12:56:49.179615+00:00"
     },
     "user-guide/configuring-models.md": {
       "sha": "ace0a250cc1f17ed7e73fd7ac338a546548ad5c9",
@@ -409,8 +409,8 @@
       "last_updated": "2026-12-07T02:22:22.814769+00:00"
     },
     "user-guide/docker.md": {
-      "sha": "75200a71afb8a19b6dc16a48d84e97e9844e8f2d",
-      "last_updated": "2026-12-05T11:40:36.439076+00:00"
+      "sha": "fd181bf653b0a5db6be195823bcae0257d3d2ee5",
+      "last_updated": "2026-12-07T12:56:49.593320+00:00"
     },
     "user-guide/egress/index.md": {
       "sha": "90ccbb8a05e663ba816b4ac1e8bef7bca32eed5b",
@@ -497,8 +497,8 @@
       "last_updated": "2026-12-01T15:22:26.481627+00:00"
     },
     "user-guide/features/goals.md": {
-      "sha": "c395e0f9908ab1e0a14aab85a7be953cb50a7b70",
-      "last_updated": "2026-11-29T17:33:17.934393+00:00"
+      "sha": "85eaa0718f9be78f457b24db2da8f1612c642bbe",
+      "last_updated": "2026-12-07T12:56:49.958594+00:00"
     },
     "user-guide/features/heartbeat.md": {
       "sha": "475b7d23f7b80d40e975974ab06a579051bafa55",
@@ -613,8 +613,8 @@
       "last_updated": "2026-09-25T04:23:19.154246+00:00"
     },
     "user-guide/features/web-dashboard.md": {
-      "sha": "ec8ecf75be23f11a3687babfbdaa385047596ec7",
-      "last_updated": "2026-12-07T02:22:23.575142+00:00"
+      "sha": "f9718b9b471155bf238973c6bfd06def1820d82d",
+      "last_updated": "2026-12-07T12:56:50.338122+00:00"
     },
     "user-guide/features/web-search.md": {
       "sha": "1288ee9e391d6030261ecdaa456021ed935d01af",
@@ -657,8 +657,8 @@
       "last_updated": "2026-11-28T17:26:25.327144+00:00"
     },
     "user-guide/messaging/discord.md": {
-      "sha": "d561c6367ea4c6ed19bc6a99ff2b2b04930e721f",
-      "last_updated": "2026-11-29T17:33:19.146799+00:00"
+      "sha": "a13c6380905e748cfdaf4d286171cc4f01e9c469",
+      "last_updated": "2026-12-07T12:56:50.814807+00:00"
     },
     "user-guide/messaging/email.md": {
       "sha": "37b3cced272b71a2994d882633001ba5c9df6b1a",
@@ -1357,8 +1357,8 @@
       "last_updated": "2026-10-29T09:42:16.712027+00:00"
     },
     "user-guide/windows-native.md": {
-      "sha": "445a760c9f36845654ad5da75491e11c4fac26ba",
-      "last_updated": "2026-12-04T20:34:20.030779+00:00"
+      "sha": "9894c708b9159c57126ee90a2479fb5a9df938df",
+      "last_updated": "2026-12-07T12:56:51.211005+00:00"
     },
     "user-guide/windows-wsl-quickstart.md": {
       "sha": "d361f3176439276070acaa78fdbbd8f066ef29dd",
@@ -1581,8 +1581,8 @@
       "last_updated": "2026-11-09T11:10:33.243466+00:00"
     },
     "developer-guide/relay-shared-metrics.md": {
-      "sha": "8e2836564a25879265e62a1f84eb1d799c2c061f",
-      "last_updated": "2026-12-06T11:37:35.762097+00:00"
+      "sha": "4323f9078ff89330abdeb0dc57ed020637e591fc",
+      "last_updated": "2026-12-07T12:56:48.930202+00:00"
     },
     "developer-guide/state-db-recovery.md": {
       "sha": "cb70aaae1e7af943e51e2b78e2cccbc8abdfae91",
@@ -1781,7 +1781,7 @@
       "last_updated": "2026-11-18T11:23:42.427009+00:00"
     }
   },
-  "last_updated": "2026-12-07T02:22:23.783561+00:00",
+  "last_updated": "2026-12-07T12:56:51.416337+00:00",
   "source": {
     "owner": "NousResearch",
     "repo": "hermes-agent",
