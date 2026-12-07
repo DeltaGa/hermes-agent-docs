@@ -49,8 +49,8 @@
       "last_updated": "2026-11-18T11:23:38.163595+00:00"
     },
     "developer-guide/contributing.md": {
-      "sha": "ce8f6af7fbaaaed66d358391d3e2ea34f0e86c07",
-      "last_updated": "2026-12-04T09:33:37.513282+00:00"
+      "sha": "e53feb3e78ebca3976d1ad98bedf3888562531f8",
+      "last_updated": "2026-12-07T02:22:21.907094+00:00"
     },
     "developer-guide/creating-skills.md": {
       "sha": "46247a0d615e0ae54b9bd2f02254634cdb9b48ad",
@@ -213,8 +213,8 @@
       "last_updated": "2026-12-06T02:11:26.487208+00:00"
     },
     "guides/desktop-native-signin.md": {
-      "sha": "ab26d75509bdb7d84c5e7f20b86cf0c0f33ca720",
-      "last_updated": "2026-12-02T14:58:57.004151+00:00"
+      "sha": "33b42b4b086ed6942969926ff039ab3ba18211c0",
+      "last_updated": "2026-12-07T02:22:22.224460+00:00"
     },
     "guides/github-pr-review-agent.md": {
       "sha": "1d426a1bcbcbb119b3aff26a6b73717afe1a8ebb",
@@ -341,8 +341,8 @@
       "last_updated": "2026-10-06T05:49:04.022980+00:00"
     },
     "reference/cli-commands.md": {
-      "sha": "f83b7a120b7f0ede62b7d7e66d608a5d439ea63a",
-      "last_updated": "2026-12-06T20:11:25.409934+00:00"
+      "sha": "0510c841a161a13a5959c17590e2c7ad57b4d963",
+      "last_updated": "2026-12-07T02:22:22.560255+00:00"
     },
     "reference/environment-variables.md": {
       "sha": "a92ce0da97c6167b82e85acde4e17122fc4d951e",
@@ -405,8 +405,8 @@
       "last_updated": "2026-12-05T11:40:36.147225+00:00"
     },
     "user-guide/desktop.md": {
-      "sha": "876b3ad25ae456c09f150434b9ab6e880915ae79",
-      "last_updated": "2026-12-06T11:37:36.435734+00:00"
+      "sha": "5538737d91ab09774952193da30be01108da3d96",
+      "last_updated": "2026-12-07T02:22:22.814769+00:00"
     },
     "user-guide/docker.md": {
       "sha": "75200a71afb8a19b6dc16a48d84e97e9844e8f2d",
@@ -525,8 +525,8 @@
       "last_updated": "2026-10-20T14:12:46.961724+00:00"
     },
     "user-guide/features/kanban.md": {
-      "sha": "9378b53ab5d816157a50d69cab664a3c07e8c1e0",
-      "last_updated": "2026-12-04T09:33:40.894817+00:00"
+      "sha": "16496c98b7d6fe69dd046c05ee60e2454d453049",
+      "last_updated": "2026-12-07T02:22:23.218124+00:00"
     },
     "user-guide/features/lsp.md": {
       "sha": "f5a9a05575552db50baf67b916357a0473b8f51d",
@@ -613,8 +613,8 @@
       "last_updated": "2026-09-25T04:23:19.154246+00:00"
     },
     "user-guide/features/web-dashboard.md": {
-      "sha": "5f500d7e5f96f17d143daf10f5a035c5cf7e491b",
-      "last_updated": "2026-12-06T11:37:37.127173+00:00"
+      "sha": "ec8ecf75be23f11a3687babfbdaa385047596ec7",
+      "last_updated": "2026-12-07T02:22:23.575142+00:00"
     },
     "user-guide/features/web-search.md": {
       "sha": "1288ee9e391d6030261ecdaa456021ed935d01af",
@@ -1781,7 +1781,7 @@
       "last_updated": "2026-11-18T11:23:42.427009+00:00"
     }
   },
-  "last_updated": "2026-12-06T20:11:26.368328+00:00",
+  "last_updated": "2026-12-07T02:22:23.783561+00:00",
   "source": {
     "owner": "NousResearch",
     "repo": "hermes-agent",
